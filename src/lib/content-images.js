@@ -1,8 +1,11 @@
+import editorial from "../data/editorial-images.json" with { type: "json" };
 import cities from "../data/city-images.json" with { type: "json" };
 import { isUploadedMedia } from "./media.js";
 
 const region = (key, label) => ({ src: `/images/cleaned/regions/${key}.webp`, label });
 export const placeImages = {
+  "riverside-monastery": { src: "/images/supplied/riverside-monastery.webp", label: "Riverside monastery beneath forested hills" },
+  diya: { src: "/images/supplied/diya.webp", label: "A brass diya surrounded by rose petals" },
   "taj-mahal": { src: "/images/cleaned/destinations/india.webp", label: "Taj Mahal, Agra" },
   udaipur: { src: "/images/cleaned/scenes/heritage.webp", label: "Udaipur" },
   rajasthan: region("rajasthan", "Rajasthan"),
@@ -20,12 +23,25 @@ export const placeImages = {
   "tea-country": region("hill-country", "Sri Lanka tea country"),
   yala: region("yala", "Yala"),
   galle: region("galle", "Galle"),
-  "baa-atoll": region("baa-atoll", "Baa Atoll"),
-  "raa-atoll": region("raa-atoll", "Raa Atoll"),
+  mara: { src: "/images/guide/mara.webp", label: "Elephant on the savannah" },
   ...cities,
+  ...editorial,
+  airport: { src: "/images/cleaned/scenes/service-airport-hero.webp", label: "Airport terminal" },
+  planning: { src: "/images/cleaned/scenes/customer-enquiry.webp", label: "Travel maps and a notebook" },
+  courtyard: { src: "/images/cleaned/scenes/service-guides-hero.webp", label: "Haveli courtyard" },
+  kitchen: { src: "/images/ai/gastronomy.webp", label: "Cooking in a palace kitchen" },
+  "lake-palace": { src: "/images/ai/hero.webp", label: "Lakeside terrace at sunset" },
+  "forest-tiger": region("madhya-pradesh", "Tiger in Madhya Pradesh"),
+  "kerala-coast": { src: "/images/cleaned/scenes/service-yoga-hero.webp", label: "Kerala coast at sunset" },
 };
 
 const places = [
+  [/\brishikesh\b/i, "rishikesh"],
+  [/\bnairobi\b/i, "nairobi"],
+  [/\b(?:masai|maasai) mara\b/i, "mara"],
+  [/\blaikipia\b/i, "laikipia"],
+  [/\bamboseli\b/i, "amboseli"],
+  [/\bzanzibar\b/i, "zanzibar"],
   [/\b(?:taj(?: mahal)?|mehtab bagh|golden triangle)\b/i, "taj-mahal"],
   [/\bold(?: and new)? delhi\b|\bchandni chowk\b|\bjama masjid\b/i, "old-delhi"],
   [/\b(?:new )?delhi\b/i, "delhi"],
@@ -33,7 +49,8 @@ const places = [
   [/\b(?:fatehpur sikri|panch mahal)\b/i, "fatehpur-sikri"],
   [/\b(?:jaipur|amber fort|hawa mahal|pink city)\b/i, "jaipur"],
   [/\b(?:shekhawati|mandawa)\b/i, "shekhawati"],
-  [/\b(?:thar(?: desert)?|jaisalmer|sam dunes)\b/i, "thar-desert"],
+  [/\bjaisalmer\b/i, "jaisalmer"],
+  [/\b(?:thar(?: desert)?|sam dunes)\b/i, "thar-desert"],
   [/\b(?:jodhpur|mehrangarh|blue city)\b/i, "jodhpur"],
   [/\b(?:udaipur|lake pichola)\b/i, "udaipur"],
   [/\brajasthan\b/i, "rajasthan"],
@@ -62,9 +79,6 @@ const places = [
   [/\byala\b/i, "yala"],
   [/\bgalle\b/i, "galle"],
   [/\bcolombo\b/i, "colombo"],
-  [/\bmale\b/i, "male"],
-  [/\bbaa(?: atoll)?\b/i, "baa-atoll"],
-  [/\braa(?: atoll)?\b/i, "raa-atoll"],
 ];
 
 const text = value => String(value || "").normalize("NFD").replace(/\p{Diacritic}/gu, "");
@@ -83,20 +97,23 @@ export function namedPlaceScene(value) {
 }
 
 function countryScene(value) {
-  const match = text(value).match(/\b(india|nepal|bhutan|sri[ -]lanka|maldives|himalay\w*)\b/i);
+  const match = text(value).match(/\b(india|nepal|bhutan|sri[ -]lanka|himalay\w*)\b/i);
   if (!match) return;
   return /^himalay/i.test(match[0]) ? "nepal" : match[0].toLowerCase().replace(" ", "-");
 }
 
 export function contentScene(item) {
   if (isUploadedMedia(item.scene)) return item.scene;
+  // Respect a curated subject even when the title also mentions a country.
+  if (placeImages[item.scene]) return item.scene;
   const title = item.title || item.name || "";
   const safariInSriLanka = /safari|leopard/i.test(title) && /sri lanka/i.test(`${title} ${item.category}`);
   return namedPlaceScene(title) || (safariInSriLanka ? "yala" : undefined) || countryScene(title) || namedPlaceScene(item.excerpt) || item.scene;
 }
 
 export function itineraryScene(day, journey) {
-  if (isUploadedMedia(day.scene)) return day.scene;
+  if (isUploadedMedia(day.scene) || editorial[day.scene]) return day.scene;
+  if (day.title === "Departure" && / or /i.test(day.text)) return "airport";
   return namedPlaceScene(day.title) || namedPlaceScene(day.stay) || namedPlaceScene(day.text)
     || countryScene(day.title) || countryScene(`${journey.title} ${(journey.destinations || []).join(" ")}`)
     || day.scene;

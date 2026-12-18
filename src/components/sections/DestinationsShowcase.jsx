@@ -13,14 +13,14 @@ export default async function DestinationsShowcase({ title, intro, className }) 
           <Reveal as="h2" className="display-lg">
             {title ?? (
               <>
-                Five destinations.
+                Five regions,
                 <br />
-                One standard of care.
+                each with its own rhythm.
               </>
             )}
           </Reveal>
           <Reveal as="p" delay={0.1} className="max-w-[16.5rem] text-[13px] leading-[1.75] text-ivory/65 md:mb-2">
-            {intro ?? "We specialise deeply rather than broadly: five places we know first-hand, designed privately and without haste."}
+            {intro ?? "We would rather you saw less and felt more. Every journey is built around the pace of the place, not a checklist."}
           </Reveal>
         </div>
 
@@ -46,7 +46,7 @@ export default async function DestinationsShowcase({ title, intro, className }) 
           ))}
         </Stagger>
         <div className="mt-10 flex flex-col justify-between gap-4 border-t border-ivory/20 pt-6 sm:flex-row sm:items-center">
-          <p className="max-w-lg text-sm leading-relaxed text-ivory/80">From Himalayan valleys to the Indian Ocean, combine our destinations in one privately planned journey.</p>
+          <p className="max-w-lg text-sm leading-relaxed text-ivory/80">Combine India with Nepal, Bhutan or Sri Lanka in one private journey.</p>
           <Link href="/journeys/multi-country" className="shrink-0 border-b border-gold pb-2 text-sm text-gold">Explore multi-country journeys</Link>
         </div>
       </div>

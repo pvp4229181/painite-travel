@@ -9,7 +9,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
   title: "About Painite",
-  description: "Painite is a private travel company based in Agra, India, specialising in five destinations across South Asia and the Indian Ocean.",
+  description: "Painite is a private travel company based in Agra, India, specialising in South Asia and East Africa.",
   path: "/about",
 });
 
@@ -22,7 +22,7 @@ const more = [
   {
     href: "/our-expertise",
     title: "Our expertise",
-    text: "Five destinations only, so our knowledge runs deep. We know the hotels, guides and logistics first-hand.",
+    text: "We know the hotels, guides and logistics first-hand.",
   },
   {
     href: "/heart-of-our-business",
@@ -61,8 +61,8 @@ export default function AboutPage() {
                 the people taking them.
               </p>
               <p>
-                We are based in Agra, a few minutes from the Taj Mahal, and we work in only five places: India, Nepal,
-                Bhutan, Sri Lanka and the Maldives. Staying small and specialised means we know the guides, the hotels
+                We are based in Agra, a few minutes from the Taj Mahal, and we plan private journeys across India, Nepal,
+                Bhutan, Sri Lanka and East Africa. Staying small and specialised means we know the guides, the hotels
                 and the quiet corners personally.
               </p>
             </Reveal>
@@ -71,7 +71,7 @@ export default function AboutPage() {
             </Reveal>
           </div>
           <Reveal className="relative aspect-[4/4.2] overflow-hidden">
-            <Landscape scene="lake" />
+            <Landscape scene="india" />
           </Reveal>
         </div>
       </section>

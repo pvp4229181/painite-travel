@@ -7,7 +7,7 @@ import { site } from "@/data/site";
 export default function JourneyPlanner({ destinations, experiences, defaultDestination, defaultExperience, journey }) {
   return <div className="journey-planner">
     <section className="planner-hero">
-      <Image quality={90} src="/images/cleaned/scenes/island.webp" alt="A palm-lined beach and turquoise water in the Maldives" fill priority sizes="100vw" className="object-cover" />
+      <Image quality={90} src="/images/cleaned/regions/galle.webp" alt="The lighthouse on Sri Lanka’s Galle coast" fill priority sizes="100vw" className="object-cover" />
       <div className="planner-hero-shade" aria-hidden="true" />
       <div className="container-luxe"><Link href="/" className="planner-breadcrumb">PAINITE TRAVELS <span>/</span> PLAN YOUR JOURNEY</Link><p className="eyebrow">LET YOUR NEXT CHAPTER BEGIN</p><h1>A little inspiration.<br /><em>A journey entirely yours.</em></h1><p>Tell us what you are dreaming of. We will take care of the details.</p></div>
     </section>

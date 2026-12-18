@@ -143,15 +143,6 @@
     "generator": "Gemini",
     "originalFilename": "Gemini_Generated_Image_qk4g3oqk4g3oqk4g (1).png"
   },
-  "male": {
-    "label": "Malé",
-    "src": "/images/cleaned/cities/male.webp",
-    "alt": "An aerial view of the compact island city of Malé in the Maldives",
-    "width": 2048,
-    "height": 1374,
-    "generator": "Gemini",
-    "originalFilename": "Gemini_Generated_Image_qk4g3oqk4g3oqk4g (2).png"
-  },
   "kathmandu": {
     "label": "Kathmandu",
     "src": "/images/cleaned/cities/kathmandu.webp",

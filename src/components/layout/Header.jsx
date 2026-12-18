@@ -111,7 +111,7 @@ export default function Header() {
           href="/plan-your-journey"
           className="group hidden items-center gap-3 border border-ivory/40 bg-ivory px-4 py-2.5 text-[12.5px] text-ink transition-colors hover:border-gold hover:bg-gold hover:text-ink lg:inline-flex"
         >
-          Enquire Privately
+          Plan your journey
           <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" strokeWidth={1.5} />
         </Link>
 
@@ -178,7 +178,7 @@ export default function Header() {
                 onClick={() => setMenuOpen(false)}
                 className="mt-10 inline-flex items-center justify-center gap-3 bg-gold px-6 py-4 text-sm text-ink"
               >
-                Enquire Privately <ArrowRight className="size-4" strokeWidth={1.5} />
+                Plan your journey <ArrowRight className="size-4" strokeWidth={1.5} />
               </Link>
               <div className="mt-10 space-y-2 text-sm text-ivory/70">
                 <a href={`mailto:${site.email}`} className="block">

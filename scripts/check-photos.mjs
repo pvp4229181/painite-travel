@@ -3,7 +3,7 @@ import fs from "node:fs/promises";
 import sharp from "sharp";
 
 const photos = JSON.parse(await fs.readFile("src/data/photography.json", "utf8"));
-assert.equal(photos.length, 39, "Every built-in photograph needs a credit");
+assert.equal(photos.length, 32, "Every built-in photograph needs a credit");
 assert.equal(new Set(photos.map(p => p.key)).size, photos.length, "Every image placement needs a unique key");
 const checks = [];
 for (const photo of photos) {
@@ -36,5 +36,6 @@ for (const photo of photos) {
   checks.push({ key: photo.key, width: metadata.width, height: metadata.height, nativeWidth: photo.nativeWidth, nativeHeight: photo.nativeHeight, upscaled: photo.upscaled, license: photo.license, source: photo.source });
 }
 const reportDirectory = photos.every(photo => photo.kind === "ai-recreation") ? "output/themed-2k" : "output/photo-refresh";
+await fs.mkdir(reportDirectory, { recursive: true });
 await fs.writeFile(`${reportDirectory}/asset-checks.json`, `${JSON.stringify({ photos: photos.length, uniqueSources: new Set(photos.map(p => p.source || p.originalFilename)).size, suppliedImages: photos.filter(p => p.kind === "user-provided-ai").length, allDimensionsMatch: true, checks }, null, 2)}\n`);
 console.log(`Verified ${photos.length} website image placements and their dimensions.`);

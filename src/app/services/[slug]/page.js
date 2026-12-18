@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import TravelGuide from "@/components/sections/TravelGuide";
 import ServiceEditorial from "@/components/sections/ServiceEditorial";
 import EnquirySection from "@/components/sections/EnquirySection";
 import { getServiceDetail, serviceDetails } from "@/data/services";
@@ -22,5 +23,18 @@ export default async function ServicePage({ params }) {
   if (!s) notFound();
   const [destinations, experiences] = await Promise.all([getDestinations(), getExperiences()]);
 
-  return <><ServiceEditorial service={s} allServices={serviceDetails} /><EnquirySection destinations={destinations} experiences={experiences} /></>;
+  const yoga = slug === "yoga-retreats";
+  return (
+    <>
+      <ServiceEditorial service={s} allServices={serviceDetails} />
+      {yoga && <TravelGuide slug={slug} name={s.name} />}
+      <EnquirySection
+        destinations={destinations}
+        experiences={experiences}
+        defaultDestination={yoga ? "india" : ""}
+        defaultExperience={yoga ? "wellness" : ""}
+        retreat={yoga}
+      />
+    </>
+  );
 }

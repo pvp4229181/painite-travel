@@ -6,12 +6,12 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "Our expertise",
   description:
-    "Specialists in five destinations: destination and hotel knowledge, guide networks, ground logistics and personal service across South Asia and the Indian Ocean.",
+    "Local guides, hotel knowledge and personal service across South Asia and East Africa.",
   path: "/our-expertise",
 });
 
 const areas = [
-  { title: "Destination knowledge", text: "First-hand, current understanding of five destinations: seasons, regions, and the places worth your time." },
+  { title: "Destination knowledge", text: "Our teams know the seasons, the routes and the places worth your time." },
   { title: "Hotel knowledge", text: "We know the hotels personally: the right rooms, the right welcomes, the right fit for each journey." },
   { title: "Guide network", text: "Licensed specialists, historians and naturalists, matched to interests and language." },
   { title: "Ground logistics", text: "Transfers, permits, timing and contingencies, coordinated so travel feels effortless." },
@@ -22,9 +22,9 @@ const areas = [
 ];
 
 const trust = [
-  "Registered private limited company: Painite Travels Private Limited",
-  "Based in Agra, Uttar Pradesh, India",
-  "Recognised tourism registrations and professional memberships (verifiable details on request)",
+  "Painite Travels Pvt. Ltd · GSTIN 09AAPCP0418B1ZM",
+  "Registered office: Fatehabad Road, Agra 282001, Uttar Pradesh, India",
+  "Our own ground teams in India, Kenya, Nepal and Bhutan",
 ];
 
 export default function OurExpertisePage() {
@@ -33,7 +33,7 @@ export default function OurExpertisePage() {
       <PageHero
         scene="himalaya"
         eyebrow="Our expertise"
-        title="Specialists in five destinations."
+        title="Destination specialists."
         titleClass="text-[clamp(3rem,7vw,5.5rem)] max-w-4xl"
         subtitle="We go deep, not wide."
       />
@@ -41,7 +41,7 @@ export default function OurExpertisePage() {
       <section className="bg-cream text-text">
         <div className="container-luxe py-24">
           <Reveal as="p" className="max-w-2xl font-serif text-[1.75rem] leading-snug md:text-[2rem]">
-            Five destinations, known first-hand, and everything it takes to travel them privately and well.
+            Our ground teams know the hotels, guides and routes that make a private journey work.
           </Reveal>
           <p className="eyebrow mt-20 text-terracotta">Eight areas of expertise</p>
           <h2 className="display-md mt-4">What sets our work apart</h2>
@@ -62,7 +62,7 @@ export default function OurExpertisePage() {
           <div>
             <p className="eyebrow text-gold">Trust and credentials</p>
             <Reveal as="h2" className="display-lg mt-4">
-              Verifiable, not decorative.
+              Who we are
             </Reveal>
           </div>
           <div>

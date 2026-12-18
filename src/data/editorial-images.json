@@ -1,0 +1,70 @@
+{
+  "rishikesh": {
+    "src": "/images/editorial/rishikesh.webp",
+    "label": "Morning yoga beside the Ganges in Rishikesh"
+  },
+  "amboseli": {
+    "src": "/images/editorial/amboseli.webp",
+    "label": "Elephants beneath Kilimanjaro in Amboseli"
+  },
+  "laikipia": {
+    "src": "/images/editorial/laikipia.webp",
+    "label": "A white rhino grazing in Laikipia"
+  },
+  "nairobi": {
+    "src": "/images/editorial/nairobi.webp",
+    "label": "A garden lodge in Nairobi"
+  },
+  "migration": {
+    "src": "/images/editorial/migration.webp",
+    "label": "Herds moving across the Masai Mara"
+  },
+  "private-driver": {
+    "src": "/images/editorial/private-driver.webp",
+    "label": "A private drive through the Aravalli hills of Rajasthan"
+  },
+  "everest-flight": {
+    "src": "/images/editorial/everest-flight.webp",
+    "label": "A mountain flight over the Nepal Himalayas"
+  },
+  "yala-leopard": {
+    "src": "/images/editorial/yala-leopard.webp",
+    "label": "A leopard on a granite outcrop in Yala"
+  },
+  "spice-garden": {
+    "src": "/images/editorial/spice-garden.webp",
+    "label": "Pepper vines in a Kerala spice garden"
+  },
+  "hot-stone-bath": {
+    "src": "/images/editorial/hot-stone-bath.webp",
+    "label": "A traditional Bhutanese farmhouse hot-stone bath"
+  },
+  "zanzibar": {
+    "src": "/images/editorial/zanzibar.webp",
+    "label": "A dhow off the coast of Zanzibar"
+  },
+  "mirissa": {
+    "src": "/images/editorial/mirissa.webp",
+    "label": "Whale watching off Mirissa, Sri Lanka"
+  },
+  "galle-dinner": {
+    "src": "/images/editorial/galle-dinner.webp",
+    "label": "Dinner for two overlooking the sea in Galle"
+  },
+  "delhi-chaat": {
+    "src": "/images/editorial/delhi-chaat.webp",
+    "label": "Chaat at an Old Delhi food stall"
+  },
+  "pichola-boat": {
+    "src": "/images/editorial/pichola-boat.webp",
+    "label": "A private boat on Lake Pichola at sunset"
+  },
+  "wildlife-lodge": {
+    "src": "/images/editorial/wildlife-lodge.webp",
+    "label": "A tented forest lodge in Madhya Pradesh"
+  },
+  "jaisalmer": {
+    "src": "/images/editorial/jaisalmer.webp",
+    "label": "The sandstone fort above Jaisalmer"
+  }
+}

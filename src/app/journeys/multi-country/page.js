@@ -11,18 +11,17 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "Multi-country journeys",
   description:
-    "Combine India, Nepal, Bhutan, Sri Lanka and the Maldives in one seamless private journey, with permits, transfers and logistics handled end to end.",
+    "Combine India, Nepal, Bhutan and Sri Lanka, or plan an East African safari across Kenya and Tanzania.",
   path: "/journeys/multi-country",
 });
 
 const combinations = [
   { title: "India + Bhutan", text: "Cultural heritage meets Himalayan stillness: the Taj Mahal and Rajasthan paired with Paro and Punakha.", scene: "bhutan" },
-  { title: "India + Nepal", text: "Northern India's icons combined with the Kathmandu Valley and Himalayan panoramas.", scene: "himalaya" },
-  { title: "India + Nepal + Bhutan", text: "The definitive Himalayan-and-plains journey across three cultures.", scene: "golden" },
-  { title: "India + Sri Lanka", text: "The subcontinent's grandeur followed by the island's tea country and coast.", scene: "tea" },
-  { title: "India + Maldives", text: "Culture and heritage followed by pure Indian Ocean seclusion.", scene: "ocean" },
-  { title: "India + Sri Lanka + Maldives", text: "A grand tour: heritage, island variety and overwater calm.", scene: "lagoon" },
-  { title: "Nepal + Bhutan", text: "Two Himalayan cultures in one unhurried journey.", scene: "mist" },
+  { title: "India + Nepal", text: "Northern India's icons combined with the Kathmandu Valley and Himalayan panoramas.", scene: "nepal" },
+  { title: "India + Nepal + Bhutan", text: "The definitive Himalayan-and-plains journey across three cultures.", scene: "kathmandu" },
+  { title: "India + Sri Lanka", text: "The subcontinent's grandeur followed by the island's tea country and coast.", scene: "sri-lanka" },
+  { title: "Kenya + Tanzania", text: "Follow the herds from the Masai Mara to the Serengeti, with time for the Ngorongoro Crater.", scene: "migration" },
+  { title: "Nepal + Bhutan", text: "Two Himalayan cultures in one unhurried journey.", scene: "tigers-nest" },
 ];
 
 export default async function MultiCountryPage() {
@@ -41,8 +40,7 @@ export default async function MultiCountryPage() {
       <section className="bg-cream text-text">
         <div className="container-luxe py-24">
           <Reveal as="p" className="max-w-3xl font-serif text-[1.75rem] leading-snug md:text-[2rem]">
-            Our deepest strength: combining destinations into one seamless private journey, because we operate across
-            all five, not just India.
+            Pair India with Nepal, Bhutan or Sri Lanka. In East Africa, our team in Kenya works with partners in Tanzania to plan your safari around the migration.
           </Reveal>
 
           <p className="eyebrow mt-20 text-terracotta">Combinations</p>

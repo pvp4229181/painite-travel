@@ -4,8 +4,8 @@ import { useEffect, useRef } from "react";
 import Image from "next/image";
 import { Reveal } from "@/lib/motion";
 
-const filmSrc = "/videos/painite-travel-film.mp4?v=20261006-clean";
-const poster = "/images/cleaned/destinations/maldives.webp";
+const filmSrc = "/videos/painite-travel-film.mp4?v=20261217";
+const poster = "/images/cleaned/destinations/india.webp";
 
 export default function FilmBanner() {
   const sectionRef = useRef(null);
@@ -46,13 +46,13 @@ export default function FilmBanner() {
       <div className="container-luxe flex min-h-[520px] flex-col justify-center py-24 md:min-h-[640px] md:py-32">
         <Reveal as="p" className="eyebrow mb-6 text-gold-soft">The Painite film</Reveal>
         <Reveal as="h2" className="max-w-2xl font-serif text-[clamp(2.8rem,5.5vw,5.5rem)] leading-[1.06] tracking-[-0.025em] [text-wrap:balance]">
-          This is how we believe travel should feel.
+          Because the most remarkable journeys are rarely the most obvious ones.
         </Reveal>
         <Reveal as="p" delay={0.1} className="mt-6 max-w-md text-base leading-relaxed text-ivory/80">
-          From palace courtyards to Himalayan mornings and the quiet of the Indian Ocean.
+          Private, thoughtfully designed journeys across India, Nepal, Bhutan, Sri Lanka and East Africa, with our own ground teams and trusted partners.
         </Reveal>
         <div className="mt-16 flex flex-wrap items-center justify-between gap-5 border-t border-ivory/25 pt-5">
-          <p className="text-xs leading-relaxed tracking-[0.1em] text-ivory/80">India · Nepal · Bhutan · Sri Lanka · Maldives</p>
+          <p className="text-xs leading-relaxed tracking-[0.1em] text-ivory/80">India · Nepal · Bhutan · Sri Lanka · East Africa</p>
         </div>
       </div>
     </section>

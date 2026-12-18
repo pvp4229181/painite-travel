@@ -1,4 +1,4 @@
-// Helpers for media uploaded through the admin (stored on Cloudinary).
+// Destination films and media uploaded through the admin (stored on Cloudinary).
 // Safe to import from both server and client code.
 
 const CLOUDINARY = /^https:\/\/res\.cloudinary\.com\/[^/]+\/(image|video)\/upload\//;
@@ -16,6 +16,15 @@ function transform(url, t) {
 /** Video URL for playback: Cloudinary picks a quality that keeps the file small. */
 export function videoSrc(url) {
   return isUploadedMedia(url) ? transform(url, "q_auto") : url;
+}
+
+// An editor's upload takes priority over the bundled destination film.
+export function destinationFilm({ slug, video }) {
+  if (video) return video;
+  if (slug === "east-africa") return "/videos/hero/east-africa.mp4";
+  if (["india", "nepal", "bhutan", "sri-lanka"].includes(slug)) {
+    return `/videos/hero/${slug}.mp4?v=20261101-clean`;
+  }
 }
 
 /** A small cropped preview, for the admin. Video URLs become a still frame. */

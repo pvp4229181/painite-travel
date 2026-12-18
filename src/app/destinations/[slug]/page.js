@@ -3,6 +3,8 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import PageHero from "@/components/sections/PageHero";
 import CtaBand from "@/components/sections/CtaBand";
+import TravelGuide from "@/components/sections/TravelGuide";
+import { guides } from "@/data/guides";
 import Gallery from "@/components/sections/Gallery";
 import Landscape from "@/components/ui/Landscape";
 import { ArrowLink, Button } from "@/components/ui/Button";
@@ -10,7 +12,41 @@ import { durationLabel } from "@/data/journeys";
 import { getArticles, getDestination, getDestinations, getExperiences, getJourneysFor } from "@/lib/content";
 import { Reveal, Stagger, StaggerItem } from "@/lib/motion";
 import { buildMetadata } from "@/lib/seo";
+import { destinationFilm } from "@/lib/media";
 import { cn } from "@/lib/utils";
+
+const invitations = {
+  "india": {
+    "scene": "pichola-boat",
+    "title": "Start with a conversation",
+    "description": "Tell us when you would like to travel and what draws you to India. A planner will reply personally.",
+    "cta": "Plan my India journey"
+  },
+  "nepal": {
+    "scene": "pokhara",
+    "title": "See the Himalaya your way",
+    "description": "Tell us your dates and how active you would like to be. We will send a day-by-day plan with named hotels.",
+    "cta": "Plan my Nepal journey"
+  },
+  "bhutan": {
+    "scene": "tigers-nest",
+    "title": "Let us handle the details",
+    "description": "Tell us when you would like to go. We will check festival dates and flight seats, and send a full plan with the SDF included.",
+    "cta": "Plan my Bhutan journey"
+  },
+  "sri-lanka": {
+    "scene": "galle",
+    "title": "Let's find the right side of the island",
+    "description": "Share your travel month and your interests. We will plan around the best weather and send a full proposal.",
+    "cta": "Plan my Sri Lanka journey"
+  },
+  "east-africa": {
+    "scene": "laikipia",
+    "title": "Tell us when you can travel",
+    "description": "We will match your dates to the best place to be, then send a full plan with camps and prices.",
+    "cta": "Plan my safari"
+  }
+};
 
 const regionImages = {
   Rajasthan: { src: "/images/cleaned/regions/rajasthan.webp", alt: "Amber Fort in Rajasthan", position: "center 35%" },
@@ -29,10 +65,6 @@ const regionImages = {
   "Hill Country": { src: "/images/cleaned/regions/hill-country.webp", alt: "Tea plantations in Sri Lanka’s hill country" },
   Yala: { src: "/images/cleaned/regions/yala.webp", alt: "A leopard in Yala National Park" },
   Galle: { src: "/images/cleaned/regions/galle.webp", alt: "Galle lighthouse framed by palm trees", position: "center 50%" },
-  "North Malé Atoll": { src: "/images/cleaned/regions/north-male-atoll.webp", alt: "A palm-fringed beach in Thulusdhoo, North Malé Atoll" },
-  "Baa Atoll": { src: "/images/cleaned/regions/baa-atoll.webp", alt: "An island and turquoise lagoon in Baa Atoll" },
-  "Raa Atoll": { src: "/images/cleaned/regions/raa-atoll.webp", alt: "An infinity pool at sunset in Raa Atoll" },
-  "Southern atolls": { src: "/images/cleaned/regions/southern-atolls.webp", alt: "A whale shark swimming in open water" },
 };
 
 export async function generateStaticParams() {
@@ -62,14 +94,15 @@ export default async function DestinationPage({ params }) {
     getArticles(),
   ]);
   const exps = (d.experiences ?? []).map((s) => allExperiences.find((e) => e.slug === s)).filter(Boolean);
-  const reading = articles.filter((a) => a.category === d.name).slice(0, 3);
+  const selected = guides[slug]?.reading.map(key => articles.find(a => a.slug === key)).filter(Boolean);
+  const reading = selected?.length ? selected : articles.filter(a => a.category === d.name).slice(0, 3);
   const places = d.places ?? [];
 
   return (
     <>
       <PageHero
         scene={d.scene}
-        video={d.video || (["india", "nepal", "bhutan", "sri-lanka", "maldives"].includes(d.slug) ? `/videos/hero/${d.slug}.mp4?v=20261101-clean` : undefined)}
+        video={destinationFilm(d)}
         title={
           <>
             <span className="eyebrow mb-4 block text-ivory/80">Luxury private travel in</span>
@@ -97,7 +130,7 @@ export default async function DestinationPage({ params }) {
           </div>
         }
       >
-        <Button href={`/plan-your-journey?destination=${d.slug}`}>Plan your journey</Button>
+        <Button href={`/plan-your-journey?destination=${d.slug}`}>{invitations[slug]?.cta || "Plan your journey"}</Button>
       </PageHero>
 
       {/* Intro + regions */}
@@ -234,13 +267,15 @@ export default async function DestinationPage({ params }) {
         </section>
       )}
 
+      <TravelGuide slug={slug} name={d.name} />
+
       {/* Journal */}
       {reading.length > 0 && (
         <section className="bg-cream-soft text-text">
           <div className="container-luxe py-24">
             <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
               <Reveal as="h2" className="display-md">
-                Reading on {d.name}
+                Further reading from our journal
               </Reveal>
               <ArrowLink href="/journal">Read the journal</ArrowLink>
             </div>
@@ -259,7 +294,7 @@ export default async function DestinationPage({ params }) {
         </section>
       )}
 
-      <CtaBand title={`Design your ${d.name} journey.`} cta="Plan your journey" href={`/plan-your-journey?destination=${d.slug}`} />
+      <CtaBand scene={d.cardScene || d.scene} title={`Design your ${d.name} journey.`} cta="Plan your journey" {...invitations[slug]} href={`/plan-your-journey?destination=${d.slug}`} />
     </>
   );
 }

@@ -2,15 +2,18 @@ import fs from "node:fs/promises";
 import sharp from "sharp";
 
 const jobs = JSON.parse(await fs.readFile("output/themed-2k/jobs.json", "utf8"));
+const current = JSON.parse(await fs.readFile("src/data/photography.json", "utf8"));
+const activeKeys = new Set(current.map(photo => photo.key));
 const photos = [];
 for (const job of jobs) {
+  if (!activeKeys.has(job.key)) continue;
   const relative = job.referenceSrc.replace("/images/photos/", "").replace(/\.webp$/, "");
   const result = JSON.parse(await fs.readFile(`output/themed-2k/results/${relative.replaceAll("/", "--")}.json`, "utf8"));
   const actual = await sharp(`public${result.src}`).metadata();
   if (Math.max(actual.width, actual.height) !== 2048) throw new Error(`${job.key}: export is not 2K`);
   photos.push({ key: result.key, src: result.src, alt: result.alt, title: result.alt, author: result.author, credit: result.credit, license: result.license, licenseUrl: result.licenseUrl, source: result.source, original: result.original, referenceSrc: result.referenceSrc, referenceTitle: result.title, sourceWidth: result.sourceWidth, sourceHeight: result.sourceHeight, nativeWidth: result.nativeWidth, nativeHeight: result.nativeHeight, width: actual.width, height: actual.height, upscaled: result.upscaled, kind: result.kind, generator: "ImageGen", changes: result.changes });
 }
-if (photos.length !== 39) throw new Error("The complete 39-image collection is required before installation");
+if (photos.length !== activeKeys.size) throw new Error("The complete active image collection is required before installation");
 await fs.writeFile("src/data/photography.json", `${JSON.stringify(photos, null, 2)}\n`);
 const files = [
   "src/lib/scenes.js",

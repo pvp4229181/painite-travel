@@ -26,7 +26,7 @@ export function LogoMark({ className, priority = false }) {
           className="object-contain [clip-path:inset(0_0_36%_0)]"
         />
       </span>
-      <span className="whitespace-nowrap text-[9px] leading-4 font-medium tracking-[0.12em] text-white">THE RAREST WAY TO TRAVEL</span>
+      <span className="whitespace-nowrap text-[9px] leading-4 font-medium tracking-[0.12em] text-white">LUXURY IS IN THE KNOWING.</span>
     </span>
   );
 }

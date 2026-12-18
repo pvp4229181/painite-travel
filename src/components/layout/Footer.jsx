@@ -24,6 +24,11 @@ export default async function Footer() {
           <Logo imageClassName="h-20 sm:h-24" />
           <p className="mt-5 font-serif text-lg text-gold">{site.tagline}</p>
           <p className="mt-5 max-w-[16rem] text-[13px] leading-relaxed text-ivory/75">{site.description}</p>
+          <h2 className="mt-6 font-serif text-xl text-ivory">Our own ground teams</h2>
+          <p className="mt-3 max-w-[16rem] text-[13px] leading-relaxed text-ivory/75">
+            Delhi, Agra, Jaipur, Udaipur, Jodhpur and Jaisalmer in India<br />
+            Kenya · Nepal · Bhutan
+          </p>
         </div>
 
         <Column title="Destinations">
@@ -76,7 +81,8 @@ export default async function Footer() {
               {site.phone}
             </a>
           </li>
-          <li>{site.address}</li>
+          <li>Registered office: {site.streetAddress}, Agra {site.postalCode}, Uttar Pradesh, India</li>
+          <li>GSTIN {site.gstin}</li>
           <li>
             <a href={site.whatsappHref} target="_blank" rel="noopener noreferrer" className={linkCls}>
               Chat on WhatsApp
@@ -99,7 +105,7 @@ export default async function Footer() {
         </div>
         <div className="flex flex-col gap-4 border-t border-ivory/10 py-7 text-[12px] text-ivory/65 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {site.year} {site.legalName}
+            © {site.year} {site.legalName} · {site.tagline}
           </p>
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             {footerNav.legal.map((l) => (

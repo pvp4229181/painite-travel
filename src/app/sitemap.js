@@ -25,6 +25,8 @@ export default async function sitemap() {
     page("/experiences", 0.8),
     page("/services", 0.8),
     page("/plan-your-journey", 0.9),
+    page("/our-team", 0.8),
+    page("/travel-advisors", 0.8),
     page("/about", 0.6),
     page("/our-story", 0.6),
     page("/our-expertise", 0.6),

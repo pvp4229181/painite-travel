@@ -6,7 +6,7 @@ export const journeys = [
     destinations: ["nepal", "bhutan"],
     days: 18,
     nights: 17,
-    scene: "himalaya",
+    scene: "riverside-monastery",
     featured: true,
     summary: "Ancient valleys, monasteries and mountain stillness.",
     glance: {
@@ -277,28 +277,316 @@ export const journeys = [
     ],
   },
   {
-    slug: "maldives-private-escape",
-    title: "Maldives Private Escape",
-    region: "Maldives",
-    destinations: ["maldives"],
-    days: 7,
-    nights: 6,
-    scene: "lagoon",
-    summary: "One island, one lagoon and nowhere else to be.",
-    glance: {
-      destinations: "Baa Atoll",
-      style: "Island, romance, wellness",
-      season: "November to April",
-      idealFor: "Couples, honeymooners",
-      accommodation: "Over-water villa",
-    },
-    introTitle: "The right island, for you",
-    intro: "We know the islands individually, so we match you to the one that suits how you want to rest: barefoot and secluded, family-friendly, or built around the reef.",
-    itinerary: [
-      { day: "1", title: "Arrival by seaplane", text: "Met at Malé and flown over the atolls to your island.", stay: "Over-water villa", scene: "lagoon" },
-      { day: "2 to 6", title: "Island time", text: "Snorkel the house reef, a sandbank picnic, a sunset dhoni cruise and spa days.", stay: "Over-water villa", scene: "ocean" },
-      { day: "7", title: "Departure", text: "Seaplane back to Malé for your onward flight.", stay: null, scene: "dusk" },
+    slug: "rajasthan-at-your-pace",
+    title: "Rajasthan at your pace",
+    region: "India",
+    destinations: [
+      "india"
     ],
+    days: 14,
+    nights: 13,
+    scene: "jodhpur",
+    summary: "India, without the rush. Every route is a starting point. We change it around your pace, health and interests.",
+    glance: {
+      destinations: "Delhi, Agra, Fatehpur Sikri and Abhaneri, Jaipur, Jodhpur, Jaisalmer, Udaipur",
+      style: "Heritage and architecture",
+      season: "October to March",
+      idealFor: "First-time visitors",
+      accommodation: "Palaces and heritage hotels"
+    },
+    introTitle: "A sample 14-day route through Rajasthan",
+    intro: "India rewards people who travel it slowly, with good local help. It punishes the over-packed itinerary. Our own teams live and work along the classic north Indian route, so your journey is planned by the people who will look after you on the ground.",
+    itinerary: [
+      {
+        day: "1–2",
+        title: "Delhi",
+        text: "Arrive and rest. Old Delhi with a local guide, Humayun's Tomb in the late afternoon light.",
+        scene: "rajasthan"
+      },
+      {
+        day: "3–4",
+        title: "Agra",
+        text: "The Taj Mahal at sunrise, Agra Fort, Mehtab Bagh at sunset.",
+        scene: "rajasthan"
+      },
+      {
+        day: "5",
+        title: "Fatehpur Sikri and Abhaneri",
+        text: "Two remarkable stops on the road to Jaipur.",
+        scene: "rajasthan"
+      },
+      {
+        day: "6–7",
+        title: "Jaipur",
+        text: "Amber Fort early, the City Palace, and the bazaars with someone who knows the craftsmen.",
+        scene: "rajasthan"
+      },
+      {
+        day: "8–9",
+        title: "Jodhpur",
+        text: "Mehrangarh fort and the blue city below it.",
+        scene: "rajasthan"
+      },
+      {
+        day: "10–11",
+        title: "Jaisalmer",
+        text: "The living fort and an evening in the Thar desert.",
+        scene: "rajasthan"
+      },
+      {
+        day: "12–14",
+        title: "Udaipur",
+        text: "Via the Jain temple at Ranakpur. A lake palace, a boat on Lake Pichola, then fly home via Delhi or Mumbai.",
+        scene: "rajasthan"
+      }
+    ]
+  },
+  {
+    slug: "nepal-valley-to-chitwan",
+    title: "Kathmandu Valley to Chitwan",
+    region: "Nepal",
+    destinations: [
+      "nepal"
+    ],
+    days: 9,
+    nights: 8,
+    scene: "patan",
+    summary: "The Himalaya, without the hard trek. Every route is a starting point, shaped around your pace and the weather.",
+    glance: {
+      destinations: "Kathmandu Valley, Pokhara, Chitwan, Kathmandu",
+      style: "Culture, mountains and wildlife",
+      season: "October–November, March–April",
+      idealFor: "Gentle walking and mountain views",
+      accommodation: "Heritage hotels and lodges"
+    },
+    introTitle: "A sample 9-day route",
+    intro: "You don't have to sleep in a tent to see Everest. Nepal has fine heritage hotels in Kathmandu, quiet lodges by the lake in Pokhara and comfortable camps in Chitwan, and a short flight takes you closer to the high peaks than most trekkers get in a week.",
+    itinerary: [
+      {
+        day: "1–3",
+        title: "Kathmandu Valley",
+        text: "Arrive, rest, then Patan and Bhaktapur with a historian guide. Mountain flight on the third morning.",
+        scene: "nepal"
+      },
+      {
+        day: "4–6",
+        title: "Pokhara",
+        text: "Fly over. Sunrise at Sarangkot, the lake, a foothill village walk.",
+        scene: "nepal"
+      },
+      {
+        day: "7–8",
+        title: "Chitwan",
+        text: "Two days of jeep and canoe safaris.",
+        scene: "nepal"
+      },
+      {
+        day: "9",
+        title: "Kathmandu",
+        text: "Fly back and connect home, or on to Bhutan or India.",
+        scene: "nepal"
+      }
+    ]
+  },
+  {
+    slug: "bhutan-three-valleys",
+    title: "Three valleys of Bhutan",
+    region: "Bhutan",
+    destinations: [
+      "bhutan"
+    ],
+    days: 8,
+    nights: 7,
+    scene: "punakha",
+    summary: "Bhutan, planned properly. Every route is a starting point, shaped around festivals, flights and your pace.",
+    glance: {
+      destinations: "Paro, Thimphu, Punakha",
+      style: "Monasteries and walking",
+      season: "March–May, September– November",
+      idealFor: "Culture and hiking",
+      accommodation: "Valley lodges"
+    },
+    introTitle: "A sample 8-day route",
+    intro: "Bhutan keeps visitor numbers low on purpose. Our team handles the Sustainable Development Fee and arranges a licensed Bhutanese guide, so your journey starts the moment the mountains appear on the approach into Paro.",
+    itinerary: [
+      {
+        day: "1",
+        title: "Paro",
+        text: "Fly in. Rest, then an easy visit to Paro Dzong and the national museum.",
+        scene: "bhutan"
+      },
+      {
+        day: "2–3",
+        title: "Thimphu",
+        text: "Markets, monasteries, crafts and dinner in a farmhouse.",
+        scene: "bhutan"
+      },
+      {
+        day: "4–5",
+        title: "Punakha",
+        text: "Over the Dochula pass. Punakha Dzong and a walk through rice terraces to Chimi Lhakhang.",
+        scene: "bhutan"
+      },
+      {
+        day: "6–7",
+        title: "Paro",
+        text: "A hot-stone bath, then the Tiger's Nest hike.",
+        scene: "bhutan"
+      },
+      {
+        day: "8",
+        title: "Departure",
+        text: "Fly to Delhi, Kathmandu or Bangkok.",
+        scene: "bhutan"
+      }
+    ]
+  },
+  {
+    slug: "tea-country-to-galle",
+    title: "Sri Lanka, from tea country to Galle",
+    region: "Sri Lanka",
+    destinations: [
+      "sri-lanka"
+    ],
+    days: 12,
+    nights: 11,
+    scene: "tea-country",
+    summary: "Sri Lanka: the routing matters more than the list. Every route is a starting point, built around the season and your pace.",
+    glance: {
+      destinations: "Cultural Triangle, Kandy, Tea country, Yala, Galle and the coast",
+      style: "Culture, wildlife and coast",
+      season: "Year-round, if routed well",
+      idealFor: "Wildlife and slow travel",
+      accommodation: "Bungalows and tented camps"
+    },
+    introTitle: "A sample 12-day route",
+    intro: "Sri Lanka packs a great deal into a small island. One morning you climb a fifth-century rock fortress; the next afternoon you drink tea grown on the slope below your window. Roads are slower than the map suggests, so the order you do things in makes all the difference.",
+    itinerary: [
+      {
+        day: "1–3",
+        title: "Cultural Triangle",
+        text: "Land in Colombo and drive north. Sigiriya, Dambulla, Polonnaruwa.",
+        scene: "sri-lanka"
+      },
+      {
+        day: "4–5",
+        title: "Kandy",
+        text: "The Temple of the Tooth and the train into the hills.",
+        scene: "sri-lanka"
+      },
+      {
+        day: "6–7",
+        title: "Tea country",
+        text: "A planter's bungalow, estate walks and a tasting.",
+        scene: "sri-lanka"
+      },
+      {
+        day: "8–9",
+        title: "Yala",
+        text: "Game drives from a tented camp.",
+        scene: "sri-lanka"
+      },
+      {
+        day: "10–12",
+        title: "Galle and the coast",
+        text: "The fort, the beach and a slow last day before Colombo.",
+        scene: "sri-lanka"
+      }
+    ]
+  },
+  {
+    slug: "kenya-safari",
+    title: "A Kenyan safari",
+    region: "East Africa",
+    destinations: [
+      "east-africa"
+    ],
+    days: 10,
+    nights: 9,
+    scene: "amboseli",
+    summary: "Safaris timed to where the animals are. Add Tanzania, Rwanda or Zanzibar with our partners for a longer journey.",
+    glance: {
+      destinations: "Nairobi, Masai Mara conservancy, Laikipia, Amboseli and home",
+      style: "Private safari",
+      season: "June–October; Jan–Feb for calving",
+      idealFor: "Wildlife and photography",
+      accommodation: "Garden hotel and safari camps"
+    },
+    introTitle: "A sample 10-day Kenya safari",
+    intro: "A safari is all about timing. The same camp can be extraordinary in August and quiet in April, because the herds follow the rain. We plan around that rhythm, with our own team in Kenya and trusted partners in Tanzania and Rwanda.",
+    itinerary: [
+      {
+        day: "1–2",
+        title: "Nairobi",
+        text: "Arrive and rest in a garden hotel.",
+        scene: "nairobi"
+      },
+      {
+        day: "3–6",
+        title: "Masai Mara conservancy",
+        text: "A light-aircraft flight to a camp chosen for the month you travel.",
+        scene: "mara"
+      },
+      {
+        day: "7–8",
+        title: "Laikipia",
+        text: "Rhino country and walks with Samburu guides.",
+        scene: "laikipia"
+      },
+      {
+        day: "9–10",
+        title: "Amboseli and home",
+        text: "Elephants under Kilimanjaro, then fly back to Nairobi.",
+        scene: "amboseli"
+      }
+    ]
+  },
+  {
+    slug: "yoga-in-rishikesh",
+    title: "A yoga journey to Rishikesh",
+    region: "India",
+    destinations: [
+      "india"
+    ],
+    days: 10,
+    nights: 9,
+    scene: "rishikesh",
+    summary: "Yoga retreats in India, chosen with care, not from a brochure. Add a week of Ayurveda in Kerala, or a few days in Bhutan, for a longer journey.",
+    glance: {
+      destinations: "Delhi, Agra, Rishikesh",
+      style: "Yoga and meditation",
+      season: "February to April, September to November",
+      idealFor: "Beginners and regular practitioners",
+      accommodation: "Hotels and retreat stays"
+    },
+    introTitle: "A sample 10-day yoga journey",
+    intro: "India is where yoga began, and it's also where it's easiest to end up in the wrong place. Retreats vary widely in teaching, cleanliness and honesty. We match you to one that fits how you practise, whether you're a beginner, a teacher or simply in need of rest.",
+    itinerary: [
+      {
+        day: "1",
+        title: "Delhi",
+        text: "Arrive and rest.",
+        scene: "wellness"
+      },
+      {
+        day: "2–3",
+        title: "Agra",
+        text: "The Taj Mahal at sunrise, then a quiet morning practice in a garden setting.",
+        scene: "wellness"
+      },
+      {
+        day: "4–9",
+        title: "Rishikesh",
+        text: "Fly to Dehradun and drive about 45 minutes to the river. Twice-daily practice, pranayama, meditation, an Ayurvedic consultation and the evening Ganga aarti.",
+        scene: "rishikesh"
+      },
+      {
+        day: "10",
+        title: "Delhi",
+        text: "Fly back and connect home.",
+        scene: "wellness"
+      }
+    ]
   },
 ];
 

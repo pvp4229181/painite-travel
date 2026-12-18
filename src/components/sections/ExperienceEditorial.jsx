@@ -1,16 +1,16 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import { ArrowUpRight, ArrowDown, Compass } from "lucide-react";
 import Landscape from "@/components/ui/Landscape";
 import { Button } from "@/components/ui/Button";
 
 const themes = {
-  culture: { eyebrow: "STORIES BEHIND THE STONES", title: "Step into a living story.", moments: "History, made personal.", label: "CULTURAL ENCOUNTERS", scenes: ["heritage", "himalaya", "heritage"] },
-  wildlife: { eyebrow: "IN THE COMPANY OF THE WILD", title: "Let nature set the pace.", moments: "Out there, extraordinary awaits.", label: "IN THE FIELD", scenes: ["wildlife", "wellness", "wildlife"] },
-  wellness: { eyebrow: "A LITTLE SPACE FOR YOURSELF", title: "Return to a slower rhythm.", moments: "Make room to feel restored.", label: "MOMENTS OF STILLNESS", scenes: ["wellness", "himalaya", "heritage"] },
-  gastronomy: { eyebrow: "A TASTE OF SOMEWHERE NEW", title: "Every flavour tells a story.", moments: "A journey, served with stories.", label: "AT THE TABLE", scenes: ["gastronomy", "heritage", "wellness"] },
-  romantic: { eyebrow: "FOR THE TWO OF YOU", title: "Time together. Memories forever.", moments: "Just you, and somewhere wonderful.", label: "OCCASIONS TO REMEMBER", scenes: ["heritage", "island", "himalaya"] },
-  adventure: { eyebrow: "TAKE THE SCENIC WAY", title: "Go a little further.", moments: "Find your own path.", label: "BEYOND THE EVERYDAY", scenes: ["himalaya", "himalaya", "wellness"] },
-  "island-time": { eyebrow: "FOLLOW THE TIDE", title: "Nowhere to rush. Everything to savour.", moments: "Your days, beautifully unhurried.", label: "BAREFOOT POSSIBILITIES", scenes: ["island", "island", "wellness"] },
+  culture: { eyebrow: "STORIES BEHIND THE STONES", title: "Step into a living story.", moments: "History, made personal.", label: "CULTURAL ENCOUNTERS", scenes: ["taj-mahal", "bumthang", "bhaktapur"] },
+  wildlife: { eyebrow: "IN THE COMPANY OF THE WILD", title: "Let nature set the pace.", moments: "Out there, extraordinary awaits.", label: "IN THE FIELD", scenes: ["forest-tiger", "chitwan", "migration"] },
+  wellness: { eyebrow: "A LITTLE SPACE FOR YOURSELF", title: "Return to a slower rhythm.", moments: "Make room to feel restored.", label: "MOMENTS OF STILLNESS", scenes: ["rishikesh", "kathmandu", "hot-stone-bath"] },
+  gastronomy: { eyebrow: "A TASTE OF SOMEWHERE NEW", title: "Every flavour tells a story.", moments: "A journey, served with stories.", label: "AT THE TABLE", scenes: ["delhi-chaat", "kitchen", "spice-garden"] },
+  romantic: { eyebrow: "FOR THE TWO OF YOU", title: "Time together. Memories forever.", moments: "Just you, and somewhere wonderful.", label: "OCCASIONS TO REMEMBER", scenes: ["pichola-boat", "galle-dinner", "nepal"] },
+  adventure: { eyebrow: "TAKE THE SCENIC WAY", title: "Go a little further.", moments: "Find your own path.", label: "BEYOND THE EVERYDAY", scenes: ["dhulikhel", "gangtey", "tea-country"] },
+  "island-time": { eyebrow: "FOLLOW THE TIDE", title: "Nowhere to rush. Everything to savour.", moments: "Your days, beautifully unhurried.", label: "BAREFOOT POSSIBILITIES", scenes: ["zanzibar", "mirissa", "galle-dinner"] },
 };
 
 export default function ExperienceEditorial({ experience: e, destinations, others }) {
@@ -18,7 +18,13 @@ export default function ExperienceEditorial({ experience: e, destinations, other
   const enquiry = `/plan-your-journey?experience=${encodeURIComponent(e.slug)}`;
   return <div className={`experience-editorial experience-theme-${e.slug}`}>
     <section className="experience-page-hero">
-      <Landscape scene={e.scene} video={e.video} sizes="100vw" priority />
+      <Landscape
+        scene={e.scene}
+        video={e.video}
+        sizes={e.scene === "diya" ? "(max-width: 1300px) 1300px, 100vw" : "100vw"}
+        className={e.scene === "diya" ? "max-md:[&_img]:object-[36%_center]" : undefined}
+        priority
+      />
       <div className="experience-hero-shade" aria-hidden="true" />
       <div className="container-luxe experience-hero-content">
         <Link className="experience-breadcrumb" href="/experiences">SIGNATURE EXPERIENCES <span>/</span> {e.name}</Link>

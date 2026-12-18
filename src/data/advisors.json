@@ -1,0 +1,117 @@
+{
+  "hero": {
+    "eyebrow": "For travel advisors and tour operators",
+    "title": "Our own ground teams. Your clients. Your name on every page.",
+    "copy": "When you send a client abroad, your reputation travels with them. We run private journeys with our own ground teams in India, Kenya, Nepal and Bhutan, not subcontractors we have never met. You keep the client relationship. We look after everything that happens after they land.",
+    "badge": "",
+    "cta": "Become a trade partner"
+  },
+  "title": "Our own people, on the ground where your clients are",
+  "intro": "Most programmes are sold by one company and run by another. Ours are run by our own teams. They check the hotels, brief the drivers, meet your clients at the airport and fix problems in person, in the local language, the same day.",
+  "cities": [
+    [
+      "Delhi",
+      "Arrivals, Old Delhi, gateway flights"
+    ],
+    [
+      "Agra",
+      "Taj Mahal, Agra Fort, Fatehpur Sikri"
+    ],
+    [
+      "Jaipur",
+      "Amber Fort, City Palace, bazaars"
+    ],
+    [
+      "Udaipur",
+      "Lake palaces, Lake Pichola"
+    ],
+    [
+      "Jodhpur",
+      "Mehrangarh, the blue city"
+    ],
+    [
+      "Jaisalmer",
+      "Golden fort, Thar desert camps"
+    ]
+  ],
+  "teams": [
+    [
+      "Kenya",
+      "Masai Mara and its conservancies, Amboseli, Laikipia and Samburu. Safaris timed to the migration, with light-aircraft transfers."
+    ],
+    [
+      "Nepal",
+      "Kathmandu Valley, Pokhara and Chitwan, Everest mountain flights and helicopter tours, gentle treks."
+    ],
+    [
+      "Bhutan",
+      "Paro, Thimphu, Punakha and beyond, with visas, the Sustainable Development Fee and licensed guides handled for you."
+    ]
+  ],
+  "benefits": [
+    [
+      "Fast, detailed proposals",
+      "Day-by-day itineraries with named hotels, ready to send under your brand."
+    ],
+    [
+      "Itemised rates",
+      "Hotels, transfers, guides and entry fees line by line, so you set your margin with confidence."
+    ],
+    [
+      "Your client stays yours",
+      "We never market to your clients or ask them to book with us directly. It's written into our partner agreement."
+    ],
+    [
+      "One named contact",
+      "One contact handles your files from first quote to final transfer and learns your clients' tastes."
+    ],
+    [
+      "Support while they travel",
+      "Our ground teams are a WhatsApp message away for your clients, and we tell you what happened the same day."
+    ],
+    [
+      "White-label documents",
+      "Itineraries, vouchers and welcome notes in your branding on request. Proper tax invoices for every booking."
+    ]
+  ],
+  "steps": [
+    [
+      "Send the brief",
+      "Dates, travellers, budget and interests, by email or WhatsApp."
+    ],
+    [
+      "Get a proposal",
+      "An itemised itinerary in your branding or ours."
+    ],
+    [
+      "Confirm and relax",
+      "We secure hotels, guides, permits and flights, and send vouchers."
+    ],
+    [
+      "We take it from here",
+      "Our ground team meets your clients and looks after them to departure."
+    ]
+  ],
+  "faq": [
+    [
+      "Do you work with independent advisors as well as agencies?",
+      "Yes. We work with independent advisors, host agencies, agencies and tour operators. There is no minimum volume to start."
+    ],
+    [
+      "Are the ground teams really your own?",
+      "Yes. In India (Delhi, Agra, Jaipur, Udaipur, Jodhpur and Jaisalmer), Kenya, Nepal and Bhutan, the people meeting your clients work for us."
+    ],
+    [
+      "Do you offer net rates or commission?",
+      "Every quote is itemised. Contact our trade desk for rates and terms for your agency."
+    ],
+    [
+      "Will you contact my clients directly?",
+      "Only to look after them during the trip, and in your name if you prefer. We never sell to your clients or ask them to rebook with us."
+    ],
+    [
+      "What happens if something goes wrong on tour?",
+      "Our ground team in that region fixes it on the spot, and we tell you what happened the same day."
+    ]
+  ]
+}

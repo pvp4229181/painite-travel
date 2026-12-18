@@ -79,7 +79,7 @@ export default async function JourneyPage({ params }) {
               </Reveal>
             </div>
             <Reveal className="relative aspect-[4/2.9] overflow-hidden">
-              <Landscape scene={j.scene} />
+              <Landscape scene={j.itinerary.find(day => day.scene !== j.scene)?.scene || j.scene} />
             </Reveal>
           </div>
         </div>
@@ -103,6 +103,7 @@ export default async function JourneyPage({ params }) {
       <Gallery items={j.gallery} eyebrow="Gallery" title="Moments from the journey" className="bg-cream-soft" />
 
       <CtaBand
+        scene={j.itinerary.at(-2)?.scene || j.scene}
         title={
           <>
             Make this journey

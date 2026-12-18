@@ -2,24 +2,25 @@ export const site = {
   name: "Painite Travels",
   shortName: "Painite",
   legalName: "Painite Travels Private Limited",
-  tagline: "Rare by nature. Bespoke by design.",
+  tagline: "Luxury is in the knowing.",
   description:
-    "Private journeys across India, Nepal, Bhutan, Sri Lanka and the Maldives, each one shaped around you.",
+    "Private journeys across India, Nepal, Bhutan, Sri Lanka and East Africa, each one shaped around you.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://painitetravels.com",
-  email: "info@painitetravels.com",
+  gstin: "09AAPCP0418B1ZM",
+  email: "sales@painitetravels.com",
   altEmail: "painitetravels@hotmail.com",
   phone: "+91 97189 75554",
   phoneHref: "tel:+919718975554",
   whatsappHref: "https://wa.me/919718975554",
   address: "Agra, Uttar Pradesh, India",
-  streetAddress: "Nai Abadi, Nagla Dheem, Post Dhandhupura, Tajganj, Kalal Kheria",
-  postalCode: "282006",
+  streetAddress: "Fatehabad Road",
+  postalCode: "282001",
   hours: "Monday to Friday, 9am to 6pm IST",
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nai+Abadi+Nagla+Dheem+Post+Dhandhupura+Tajganj+Agra+282006",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fatehabad+Road+Agra+282001",
   year: 2026,
 };
 
-// Matches the menu of the previous painitetravels.com: four sections with dropdowns, then the journal.
+// Public navigation and dropdown links.
 export const mainNav = [
   {
     label: "Journeys",
@@ -29,7 +30,7 @@ export const mainNav = [
       { label: "Nepal", href: "/destinations/nepal" },
       { label: "Bhutan", href: "/destinations/bhutan" },
       { label: "Sri Lanka", href: "/destinations/sri-lanka" },
-      { label: "Maldives", href: "/destinations/maldives" },
+      { label: "East Africa", href: "/destinations/east-africa" },
       { label: "Multi-country journeys", href: "/journeys/multi-country" },
     ],
   },
@@ -60,6 +61,8 @@ export const mainNav = [
     label: "About",
     href: "/about",
     children: [
+      { label: "Our team", href: "/our-team" },
+      { label: "Travel advisors", href: "/travel-advisors" },
       { label: "Our Story", href: "/our-story" },
       { label: "Our Expertise", href: "/our-expertise" },
       { label: "Responsible Travel", href: "/responsible-travel" },
@@ -71,6 +74,8 @@ export const mainNav = [
 
 export const footerNav = {
   painite: [
+    { label: "Meet the team", href: "/our-team" },
+    { label: "For travel advisors", href: "/travel-advisors" },
     { label: "About Painite", href: "/about" },
     { label: "Our story", href: "/our-story" },
     { label: "Our expertise", href: "/our-expertise" },

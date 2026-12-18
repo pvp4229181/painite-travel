@@ -1,6 +1,7 @@
 import PageHero from "@/components/sections/PageHero";
 import CtaBand from "@/components/sections/CtaBand";
 import Landscape from "@/components/ui/Landscape";
+import FounderSignature from "@/components/ui/FounderSignature";
 import { Reveal, Stagger, StaggerItem } from "@/lib/motion";
 import { buildMetadata } from "@/lib/seo";
 
@@ -49,7 +50,7 @@ export default function OurStoryPage() {
   return (
     <>
       <PageHero
-        scene="heritage"
+        scene="agra"
         eyebrow="Our story"
         title="From humble beginnings to a life in luxury travel."
         titleClass="text-[clamp(2.8rem,6.5vw,5.2rem)] max-w-5xl"
@@ -85,7 +86,7 @@ export default function OurStoryPage() {
           </div>
           <Reveal className="lg:pt-10">
             <div className="relative aspect-[4/4.2] overflow-hidden">
-              <Landscape scene="desert" />
+              <Landscape scene="india" />
             </div>
             <p className="mt-6 border-l-2 border-terracotta pl-4 font-serif text-[1.45rem] italic leading-snug text-terracotta">
               &ldquo;Our idea of a trip was visiting my nani&apos;s village. It was simple, warm, and real.&rdquo;
@@ -165,8 +166,7 @@ export default function OurStoryPage() {
               </p>
               <p>So wherever your next journey leads, I hope we&apos;ll walk that path with you.</p>
             </Reveal>
-            <p className="mt-10 font-script text-4xl text-terracotta">Warmly, Anurag</p>
-            <p className="mt-2 text-[13px] text-muted">Anurag Rathore, Founder, Painite Travels</p>
+            <FounderSignature />
           </div>
         </div>
       </section>

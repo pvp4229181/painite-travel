@@ -59,7 +59,7 @@ export default async function ArticlePage({ params }) {
           ))}
         </div>
       </section>
-      <CtaBand />
+      <CtaBand scene="planning" />
     </>
   );
 }

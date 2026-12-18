@@ -136,8 +136,8 @@
     "journey": "india-golden-triangle",
     "day": "7",
     "title": "Departure",
-    "scene": "jaipur",
-    "src": "/images/cleaned/cities/jaipur.webp"
+    "scene": "airport",
+    "src": "/images/cleaned/scenes/service-airport-hero.webp"
   },
   {
     "journey": "rajasthan-luxury",
@@ -322,24 +322,206 @@
     "src": "/images/cleaned/cities/paro.webp"
   },
   {
-    "journey": "maldives-private-escape",
+    "journey": "rajasthan-at-your-pace",
+    "day": "1–2",
+    "title": "Delhi",
+    "scene": "delhi",
+    "src": "/images/cleaned/cities/delhi.webp"
+  },
+  {
+    "journey": "rajasthan-at-your-pace",
+    "day": "3–4",
+    "title": "Agra",
+    "scene": "agra",
+    "src": "/images/cleaned/cities/agra.webp"
+  },
+  {
+    "journey": "rajasthan-at-your-pace",
+    "day": "5",
+    "title": "Fatehpur Sikri and Abhaneri",
+    "scene": "fatehpur-sikri",
+    "src": "/images/cleaned/cities/fatehpur-sikri.webp"
+  },
+  {
+    "journey": "rajasthan-at-your-pace",
+    "day": "6–7",
+    "title": "Jaipur",
+    "scene": "jaipur",
+    "src": "/images/cleaned/cities/jaipur.webp"
+  },
+  {
+    "journey": "rajasthan-at-your-pace",
+    "day": "8–9",
+    "title": "Jodhpur",
+    "scene": "jodhpur",
+    "src": "/images/cleaned/cities/jodhpur.webp"
+  },
+  {
+    "journey": "rajasthan-at-your-pace",
+    "day": "10–11",
+    "title": "Jaisalmer",
+    "scene": "jaisalmer",
+    "src": "/images/editorial/jaisalmer.webp"
+  },
+  {
+    "journey": "rajasthan-at-your-pace",
+    "day": "12–14",
+    "title": "Udaipur",
+    "scene": "udaipur",
+    "src": "/images/cleaned/scenes/heritage.webp"
+  },
+  {
+    "journey": "nepal-valley-to-chitwan",
+    "day": "1–3",
+    "title": "Kathmandu Valley",
+    "scene": "kathmandu",
+    "src": "/images/cleaned/cities/kathmandu.webp"
+  },
+  {
+    "journey": "nepal-valley-to-chitwan",
+    "day": "4–6",
+    "title": "Pokhara",
+    "scene": "pokhara",
+    "src": "/images/cleaned/regions/pokhara.webp"
+  },
+  {
+    "journey": "nepal-valley-to-chitwan",
+    "day": "7–8",
+    "title": "Chitwan",
+    "scene": "chitwan",
+    "src": "/images/cleaned/regions/chitwan.webp"
+  },
+  {
+    "journey": "nepal-valley-to-chitwan",
+    "day": "9",
+    "title": "Kathmandu",
+    "scene": "kathmandu",
+    "src": "/images/cleaned/cities/kathmandu.webp"
+  },
+  {
+    "journey": "bhutan-three-valleys",
     "day": "1",
-    "title": "Arrival by seaplane",
-    "scene": "male",
-    "src": "/images/cleaned/cities/male.webp"
+    "title": "Paro",
+    "scene": "paro",
+    "src": "/images/cleaned/cities/paro.webp"
   },
   {
-    "journey": "maldives-private-escape",
-    "day": "2 to 6",
-    "title": "Island time",
-    "scene": "maldives",
-    "src": "/images/cleaned/destinations/maldives.webp"
+    "journey": "bhutan-three-valleys",
+    "day": "2–3",
+    "title": "Thimphu",
+    "scene": "thimphu",
+    "src": "/images/cleaned/regions/thimphu.webp"
   },
   {
-    "journey": "maldives-private-escape",
-    "day": "7",
+    "journey": "bhutan-three-valleys",
+    "day": "4–5",
+    "title": "Punakha",
+    "scene": "punakha",
+    "src": "/images/cleaned/regions/punakha.webp"
+  },
+  {
+    "journey": "bhutan-three-valleys",
+    "day": "6–7",
+    "title": "Paro",
+    "scene": "paro",
+    "src": "/images/cleaned/cities/paro.webp"
+  },
+  {
+    "journey": "bhutan-three-valleys",
+    "day": "8",
     "title": "Departure",
-    "scene": "male",
-    "src": "/images/cleaned/cities/male.webp"
+    "scene": "airport",
+    "src": "/images/cleaned/scenes/service-airport-hero.webp"
+  },
+  {
+    "journey": "tea-country-to-galle",
+    "day": "1–3",
+    "title": "Cultural Triangle",
+    "scene": "sigiriya",
+    "src": "/images/cleaned/regions/cultural-triangle.webp"
+  },
+  {
+    "journey": "tea-country-to-galle",
+    "day": "4–5",
+    "title": "Kandy",
+    "scene": "kandy",
+    "src": "/images/cleaned/cities/kandy.webp"
+  },
+  {
+    "journey": "tea-country-to-galle",
+    "day": "6–7",
+    "title": "Tea country",
+    "scene": "tea-country",
+    "src": "/images/cleaned/regions/hill-country.webp"
+  },
+  {
+    "journey": "tea-country-to-galle",
+    "day": "8–9",
+    "title": "Yala",
+    "scene": "yala",
+    "src": "/images/cleaned/regions/yala.webp"
+  },
+  {
+    "journey": "tea-country-to-galle",
+    "day": "10–12",
+    "title": "Galle and the coast",
+    "scene": "galle",
+    "src": "/images/cleaned/regions/galle.webp"
+  },
+  {
+    "journey": "kenya-safari",
+    "day": "1–2",
+    "title": "Nairobi",
+    "scene": "nairobi",
+    "src": "/images/editorial/nairobi.webp"
+  },
+  {
+    "journey": "kenya-safari",
+    "day": "3–6",
+    "title": "Masai Mara conservancy",
+    "scene": "mara",
+    "src": "/images/guide/mara.webp"
+  },
+  {
+    "journey": "kenya-safari",
+    "day": "7–8",
+    "title": "Laikipia",
+    "scene": "laikipia",
+    "src": "/images/editorial/laikipia.webp"
+  },
+  {
+    "journey": "kenya-safari",
+    "day": "9–10",
+    "title": "Amboseli and home",
+    "scene": "amboseli",
+    "src": "/images/editorial/amboseli.webp"
+  },
+  {
+    "journey": "yoga-in-rishikesh",
+    "day": "1",
+    "title": "Delhi",
+    "scene": "delhi",
+    "src": "/images/cleaned/cities/delhi.webp"
+  },
+  {
+    "journey": "yoga-in-rishikesh",
+    "day": "2–3",
+    "title": "Agra",
+    "scene": "agra",
+    "src": "/images/cleaned/cities/agra.webp"
+  },
+  {
+    "journey": "yoga-in-rishikesh",
+    "day": "4–9",
+    "title": "Rishikesh",
+    "scene": "rishikesh",
+    "src": "/images/editorial/rishikesh.webp"
+  },
+  {
+    "journey": "yoga-in-rishikesh",
+    "day": "10",
+    "title": "Delhi",
+    "scene": "delhi",
+    "src": "/images/cleaned/cities/delhi.webp"
   }
 ]

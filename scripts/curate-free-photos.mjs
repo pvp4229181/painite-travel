@@ -7,7 +7,6 @@ const jobs = [
   ["ai/wellness", "Kerala backwaters houseboat", "A houseboat on Kerala’s palm-lined backwaters"],
   ["ai/wildlife", "Bengal tiger forest", "Bengal tiger in its natural habitat"],
   ["ai/gastronomy", "Indian thali food", "Traditional Indian cuisine served as a thali"],
-  ["ai/island", "Maldives water villas", "Overwater villas in the Maldives"],
   ["ai/customer-enquiry", "travel map notebook", "Travel planning with maps and notes"],
   ["ai/services-curator", "Rajasthan hotel courtyard", "An intimate Rajasthan heritage courtyard"],
   ["ai/services-hospitality", "Samode Haveli courtyard", "A heritage hotel courtyard in Rajasthan"],
@@ -18,7 +17,6 @@ const jobs = [
   ["destinations/nepal-photoreal-20261005", "Annapurna panorama Nepal", "The Annapurna mountains in Nepal"],
   ["destinations/bhutan-photoreal-20261005", "Punakha Dzong Bhutan", "Punakha Dzong and its Himalayan surroundings"],
   ["destinations/sri-lanka-photoreal-20261005", "Sri Lanka tea plantation", "Sri Lanka’s green tea country"],
-  ["destinations/maldives-photoreal-20261005", "Maldives atoll", "A coral island in the Maldives"],
   ["regions/rajasthan-20261005", "Amber Fort Jaipur", "Amber Fort in Rajasthan"],
   ["regions/kerala-20261005", "Alleppey houseboat", "A houseboat on Kerala’s backwaters"],
   ["regions/varanasi-20261005", "Varanasi ghats sunrise", "Varanasi’s riverside ghats"],
@@ -35,11 +33,6 @@ const jobs = [
   ["regions/hill-country-20261005", "Nuwara Eliya tea plantation", "Tea plantations in Sri Lanka’s hill country"],
   ["regions/yala-20261005", "Yala leopard", "A leopard in Yala National Park"],
   ["regions/galle-20261005", "Galle lighthouse fort", "Galle’s coastal fort and lighthouse"],
-  ["regions/north-male-atoll-20261005", "North Male Atoll island", "An island in North Malé Atoll"],
-  ["regions/baa-atoll-20261005", "Baa Atoll manta", "Marine life in Baa Atoll"],
-  ["regions/raa-atoll-20261005", "Raa Atoll island", "An island in Raa Atoll"],
-  ["regions/southern-atolls-20261005", "whale shark", "A whale shark swimming in open water"],
-  ["travel-film-poster", "Maldives aerial lagoon", "A Maldivian island and its turquoise lagoon"],
 ];
 
 const headers = { "User-Agent": "PainitePhotoCuration/1.0 (travel website; image attribution retained)" };

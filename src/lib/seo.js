@@ -40,7 +40,7 @@ export function organizationJsonLd() {
       addressRegion: "Uttar Pradesh",
       addressCountry: "IN",
     },
-    areaServed: ["India", "Nepal", "Bhutan", "Sri Lanka", "Maldives"],
+    areaServed: ["India", "Nepal", "Bhutan", "Sri Lanka", "East Africa"],
   };
 }
 

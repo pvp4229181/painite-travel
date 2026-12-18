@@ -559,3 +559,35 @@ section[id] { scroll-margin-top: 90px; }
   .planner-form-heading h2 { font-size: 32px; }
   .planner-visit > div { flex-direction: column; align-items: flex-start; gap: 24px; }
 }
+
+/* Decorative backgrounds stay behind the content and never cover photos or controls. */
+#main section.bg-ink:not(.isolate),
+#main :is(.journey-invitation-card, .enquiry-card-header, .service-guides-content,
+          .airport-welcome-panel, .airport-planning-note, .experience-more, .planner-direct),
+footer.bg-ink-deep {
+  background-image: url("/brand/diamonds.svg");
+  background-position: center;
+  background-size: 36px 36px;
+
+  @media (width <= 740px) {
+    background-size: 30px 30px;
+  }
+}
+
+#main > section:is(.bg-cream, .bg-cream-soft),
+#main :is(.service-bespoke-content, .service-stays-content, .service-airport-content,
+          .service-retreat-content, .experience-moments, .journey-planner, .enquiry-section) {
+  background-image: url("/brand/skyline.svg"), url("/brand/diamonds.svg");
+  background-repeat: no-repeat, repeat;
+  background-size: min(46vw, 620px) auto, 36px 36px;
+  background-position: var(--skyline-side, right) bottom 8px, center;
+
+  @media (width <= 740px) {
+    background-size: min(84vw, 410px) auto, 30px 30px;
+  }
+}
+
+#main > section:is(.bg-cream-soft, #our-philosophy),
+#main :is(.experience-moments, .service-retreat-content, .enquiry-section) {
+  --skyline-side: left;
+}

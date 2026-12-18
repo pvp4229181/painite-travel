@@ -12,7 +12,7 @@ const places = [
   "Varanasi",
   "Pokhara",
   "Kandy",
-  "Baa Atoll",
+  "Masai Mara",
   "Agra",
   "Munnar",
   "Bumthang",

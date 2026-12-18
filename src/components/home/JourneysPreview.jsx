@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Landscape from "@/components/ui/Landscape";
-import { CircleArrow } from "@/components/ui/Button";
+import { ArrowLink, CircleArrow } from "@/components/ui/Button";
 import { durationLabel } from "@/data/journeys";
 import { getJourneys } from "@/lib/content";
 import { Reveal, Stagger, StaggerItem } from "@/lib/motion";
@@ -19,8 +19,8 @@ export default async function JourneysPreview() {
             Journeys designed around you.
           </Reveal>
           <Reveal as="p" delay={0.1} className="max-w-[17.5rem] text-[13px] leading-[1.75] text-muted">
-            These are not fixed packages, but a glimpse of what is possible. Each journey is tailored entirely around
-            you.
+            Every route is a starting point. We change it around your pace, health and interests.
+            <ArrowLink className="mt-4" href="/journeys">Explore our journeys</ArrowLink>
           </Reveal>
         </div>
 

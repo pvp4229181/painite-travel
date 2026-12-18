@@ -19,6 +19,23 @@ import { contentScene, withJourneyImages } from "@/lib/content-images";
 const RETRY_AFTER_MS = 30_000;
 let lastFailure = 0;
 
+// Keep retired listings out of the public site and API without deleting CMS history.
+function publicRecord(doc) {
+  const item = toPlain(doc);
+  if (!item) return null;
+  const retired = /\b(?:maldives|maldivian|baa atoll)\b/i;
+  if ([item.slug, item.name, item.title, item.category, item.destination, item.region, ...(item.destinations ?? [])]
+      .some(value => retired.test(value))) return null;
+
+  // Older installations may still have the original coast and honeymoon descriptions.
+  if (retired.test([item.body, item.moments].join(" "))) {
+    const replacement = starterExperiences.find(e => e.slug === item.slug);
+    if (!replacement) return null;
+    return { ...item, body: replacement.body, moments: replacement.moments };
+  }
+  return item;
+}
+
 // Compatibility loader for content API routes, including single-document queries.
 export async function fromDbOr(fallback, query) {
   if (!isDbConfigured() || Date.now() - lastFailure < RETRY_AFTER_MS) return { source: "static", data: fallback() };
@@ -26,7 +43,7 @@ export async function fromDbOr(fallback, query) {
     await connectDB();
     const data = await query();
     if (Array.isArray(data) ? data.length > 0 : Boolean(data)) {
-      return { source: "mongodb", data: Array.isArray(data) ? data.map(toPlain) : toPlain(data) };
+      return { source: "mongodb", data: Array.isArray(data) ? data.map(publicRecord).filter(Boolean) : publicRecord(data) };
     }
   } catch (err) {
     lastFailure = Date.now();
@@ -48,7 +65,7 @@ async function fromDb(Model, load, fallback) {
     await connectDB();
     // An empty collection means starter content hasn't been imported yet.
     if (!(await Model.estimatedDocumentCount())) return { source: "static", data: fallback };
-    return { source: "mongodb", data: (await load()).map(toPlain) };
+    return { source: "mongodb", data: (await load()).map(publicRecord).filter(Boolean) };
   } catch (err) {
     lastFailure = Date.now();
     console.error(`[content] ${Model.modelName}: MongoDB unavailable, using starter content.`, err.message);
@@ -64,6 +81,10 @@ export const getDestinations = cache(async () => {
   );
   if (source === "static") return data;
 
+  // Existing installations may predate the East Africa guide. Respect an unpublished record.
+  if (!data.some(d => d.slug === "east-africa") && !await Destination.exists({ slug: "east-africa" })) {
+    data.push(starterDestinations.find(d => d.slug === "east-africa"));
+  }
   const regions = await Region.find({ destination: { $in: data.map((d) => d.slug) } })
     .sort({ order: 1 })
     .lean();
@@ -74,7 +95,6 @@ export const getDestinations = cache(async () => {
       nepal: ["himalaya"],
       bhutan: ["himalaya"],
       "sri-lanka": ["tea", "wellness"],
-      maldives: ["ocean", "island"],
     }[d.slug] ?? [];
     return {
       ...d,
@@ -82,7 +102,7 @@ export const getDestinations = cache(async () => {
       cardScene: previousScenes.includes(d.cardScene) ? d.slug : d.cardScene,
       homeScene: previousScenes.includes(d.homeScene) ? d.slug : d.homeScene,
       experiences: d.experiences ?? [],
-      regions: regions.filter((r) => r.destination === d.slug).map(toPlain),
+      regions: d.regions ?? regions.filter((r) => r.destination === d.slug).map(toPlain),
     };
   });
 });

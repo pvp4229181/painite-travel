@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "eyebrow": "Meet the team",
+    "title": "The people behind your journey",
+    "copy": "A travel company is only as good as the person who answers the phone at eleven at night. Our planners and ground teams meet you, drive with you and fix things when plans change.",
+    "badge": "Our own ground teams in India, Kenya, Nepal and Bhutan",
+    "cta": "Talk to our team"
+  },
+  "intro": "Your planner is your one point of contact from the first conversation until you are home. They know that the Taj is closed on Fridays, which lodge room faces the mountains, and what to do when a flight is cancelled after you have said goodbye at the airport.",
+  "planner": "Anurag grew up in Agra, where the Taj Mahal was part of his daily life. Watching visitors see it for the first time drew him to travel.",
+  "ground": "These are the people you will meet. They walk the hotels every season, brief every driver and guide, and act on the spot when something changes.",
+  "selection": [
+    ["Guides and specialists", "We match your interests to local knowledge. You might spend a morning with a historian in the Kathmandu Valley or join a naturalist on a game drive."],
+    ["Drivers and routes", "Our ground teams brief each driver on your route, the pace you prefer and where to stop. On longer journeys we plan breaks and discuss alternatives by rail or air."],
+    ["Languages", "Tell us which language you prefer when you enquire. We check guide availability for each stop before confirming the itinerary."]
+  ],
+  "faq": [
+    [
+      "Will I meet the people on this page?",
+      "Yes. Your planner looks after you from the first conversation, and our ground team in each country meets you on arrival and stays reachable throughout."
+    ],
+    [
+      "Who do I call if something goes wrong during my trip?",
+      "Our ground team in the country you are in. You will get their names and numbers before you travel."
+    ],
+    [
+      "Are your guides licensed?",
+      "We work with licensed guides wherever certification applies. In Bhutan, your journey includes a licensed Bhutanese guide. Ask your planner about the qualifications of the guide for your route."
+    ],
+    [
+      "Do you hand guests over to other companies?",
+      "Not in India, Kenya, Nepal or Bhutan, where our own teams run your journey. In Sri Lanka, Tanzania, Rwanda and Zanzibar we work with trusted partners and tell you who they are."
+    ]
+  ],
+  "cta": [
+    "Talk to the people who will plan your trip",
+    "Tell us when and where you would like to travel. A planner will reply personally."
+  ]
+}

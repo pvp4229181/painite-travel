@@ -5,7 +5,7 @@ import DestinationsShowcase from "@/components/sections/DestinationsShowcase";
 import ExperiencesList from "@/components/sections/ExperiencesList";
 import FilmBanner from "@/components/sections/FilmBanner";
 import CtaBand from "@/components/sections/CtaBand";
-import { PlanningProcess, ServicesPreview, ResponsiblePreview, JournalPreview, QuestionsPreview, EnquiryPreview } from "@/components/home/TravelDetails";
+import { WhenPlansChange, PlanningProcess, ServicesPreview, TeamPreview, JournalPreview, QuestionsPreview, EnquiryPreview } from "@/components/home/TravelDetails";
 import { getDestinations } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 
@@ -21,13 +21,14 @@ export default async function HomePage() {
       <DestinationsShowcase />
       <JourneysPreview />
       <ExperiencesList />
+      <WhenPlansChange />
       <PlanningProcess />
       <ServicesPreview />
-      <ResponsiblePreview />
+      <TeamPreview />
       <JournalPreview />
       <QuestionsPreview />
       <EnquiryPreview />
-      <CtaBand title="Ready to begin the conversation?" cta="Plan your journey" />
+      <CtaBand title="Travel well. Travel differently." cta="Plan your private journey" />
     </>
   );
 }

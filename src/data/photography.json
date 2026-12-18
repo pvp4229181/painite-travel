@@ -66,17 +66,6 @@
     "originalFilename": "Gemini_Generated_Image_yv870kyv870kyv87 (5).png"
   },
   {
-    "key": "ai/island",
-    "alt": "Overwater villas in the Maldives",
-    "title": "Overwater villas in the Maldives",
-    "kind": "user-provided-ai",
-    "src": "/images/cleaned/scenes/island.webp",
-    "width": 2048,
-    "height": 1143,
-    "generator": "Gemini",
-    "originalFilename": "Gemini_Generated_Image_yv870kyv870kyv87 (6).png"
-  },
-  {
     "key": "ai/customer-enquiry",
     "alt": "Travel planning with maps and notes",
     "title": "Travel planning with maps and notes",
@@ -185,17 +174,6 @@
     "height": 1143,
     "generator": "Gemini",
     "originalFilename": "Gemini_Generated_Image_ld13b4ld13b4ld13 (6).png"
-  },
-  {
-    "key": "destinations/maldives-photoreal-20261005",
-    "alt": "An aerial view of islands in the Maldives",
-    "title": "An aerial view of islands in the Maldives",
-    "kind": "user-provided-ai",
-    "src": "/images/cleaned/destinations/maldives.webp",
-    "width": 2048,
-    "height": 1143,
-    "generator": "Gemini",
-    "originalFilename": "Gemini_Generated_Image_ld13b4ld13b4ld13 (7).png"
   },
   {
     "key": "regions/rajasthan-20261005",
@@ -372,60 +350,5 @@
     "width": 1650,
     "height": 2048,
     "originalFilename": "Gemini_Generated_Image_6oz34a6oz34a6oz3 (2).png"
-  },
-  {
-    "key": "regions/north-male-atoll-20261005",
-    "src": "/images/cleaned/regions/north-male-atoll.webp",
-    "alt": "A palm-fringed beach in Thulusdhoo, North Malé Atoll",
-    "title": "A palm-fringed beach in Thulusdhoo, North Malé Atoll",
-    "kind": "user-provided-ai",
-    "generator": "Gemini",
-    "width": 1650,
-    "height": 2048,
-    "originalFilename": "Gemini_Generated_Image_6oz34a6oz34a6oz3 (3).png"
-  },
-  {
-    "key": "regions/baa-atoll-20261005",
-    "src": "/images/cleaned/regions/baa-atoll.webp",
-    "alt": "An island and turquoise lagoon in Baa Atoll",
-    "title": "An island and turquoise lagoon in Baa Atoll",
-    "kind": "user-provided-ai",
-    "generator": "Gemini",
-    "width": 1650,
-    "height": 2048,
-    "originalFilename": "Gemini_Generated_Image_6oz34a6oz34a6oz3 (4).png"
-  },
-  {
-    "key": "regions/raa-atoll-20261005",
-    "src": "/images/cleaned/regions/raa-atoll.webp",
-    "alt": "An infinity pool at sunset in Raa Atoll",
-    "title": "An infinity pool at sunset in Raa Atoll",
-    "kind": "user-provided-ai",
-    "generator": "Gemini",
-    "width": 1650,
-    "height": 2048,
-    "originalFilename": "Gemini_Generated_Image_6oz34a6oz34a6oz3 (5).png"
-  },
-  {
-    "key": "regions/southern-atolls-20261005",
-    "src": "/images/cleaned/regions/southern-atolls.webp",
-    "alt": "A whale shark swimming in open water",
-    "title": "A whale shark swimming in open water",
-    "kind": "user-provided-ai",
-    "generator": "Gemini",
-    "width": 1650,
-    "height": 2048,
-    "originalFilename": "Gemini_Generated_Image_6oz34a6oz34a6oz3 (6).png"
-  },
-  {
-    "key": "travel-film-poster",
-    "alt": "An aerial view of islands in the Maldives",
-    "title": "An aerial view of islands in the Maldives",
-    "kind": "user-provided-ai",
-    "src": "/images/cleaned/destinations/maldives.webp",
-    "width": 2048,
-    "height": 1143,
-    "generator": "Gemini",
-    "originalFilename": "Gemini_Generated_Image_ld13b4ld13b4ld13 (7).png"
   }
 ]
