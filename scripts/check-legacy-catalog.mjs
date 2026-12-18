@@ -1,0 +1,21 @@
+import assert from "node:assert/strict";
+import { refreshCatalog } from "../src/lib/legacy-catalog.js";
+import { journeys } from "../src/data/journeys.js";
+import { experiences } from "../src/data/experiences.js";
+
+const createdAt = "2026-10-05T07:59:45.877Z";
+const original = { createdAt, updatedAt: createdAt };
+const oldTour = { ...original, slug: "himalayan-kingdoms", scene: "himalaya" };
+const revised = { ...original, slug: "nepal-in-private", title: "Custom trip", updatedAt: "2026-12-01T00:00:00.000Z" };
+const stored = [oldTour.slug, revised.slug, "kenya-safari"];
+const result = refreshCatalog([oldTour, revised], journeys, stored);
+assert.equal(result[0].scene, "riverside-monastery");
+assert.deepEqual(result[1], revised);
+assert.ok(result.some(j => j.slug === "nepal-valley-to-chitwan"));
+assert.ok(!result.some(j => j.slug === "kenya-safari"), "Respect an unpublished new tour");
+assert.ok(!result.some(j => j.slug === "kerala-slow-waters"), "Keep deleted old tours absent");
+assert.equal(refreshCatalog([{ ...original, slug: "culture" }], experiences, ["culture"])[0].scene, "diya");
+const custom = { slug: "culture", scene: "custom", createdAt: revised.updatedAt, updatedAt: revised.updatedAt };
+assert.deepEqual(refreshCatalog([custom], experiences, ["culture"]), [custom]);
+assert.deepEqual(refreshCatalog([], journeys, stored), []);
+console.log("Verified original, edited, custom, deleted, unpublished and new catalogue entries.");

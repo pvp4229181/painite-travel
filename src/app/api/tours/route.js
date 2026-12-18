@@ -1,20 +1,12 @@
 import { NextResponse } from "next/server";
-import Tour from "@models/Tour";
-import { journeys } from "@/data/journeys";
-import { fromDbOr } from "@/lib/content";
+import { journeyCatalog } from "@/lib/content";
 
 export const runtime = "nodejs";
 
-// GET /api/tours?destination=nepal
 export async function GET(request) {
   const destination = request.nextUrl.searchParams.get("destination")?.toLowerCase();
-
-  const result = await fromDbOr(
-    () => journeys.filter((j) => !destination || j.destinations.includes(destination)),
-    () =>
-      Tour.find({ published: true, ...(destination ? { destinations: destination } : {}) })
-        .sort({ featured: -1, days: 1 })
-        .lean(),
-  );
-  return NextResponse.json(result);
+  const { source, data } = await journeyCatalog();
+  const tours = data.filter(j => !destination || j.destinations.includes(destination));
+  tours.sort((a, b) => Number(!!b.featured) - Number(!!a.featured) || a.days - b.days);
+  return NextResponse.json({ source, data: tours });
 }
