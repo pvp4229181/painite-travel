@@ -100,8 +100,7 @@ export default function Hero({ destinations: suppliedDestinations = starterDesti
       <div className="hero-stage relative flex flex-1 items-center pt-28 pb-12">
         <div className="container-luxe w-full">
           <div className="hero-copy">
-            <h1 className="hero-eyebrow uppercase"><span className="h-px w-9 shrink-0 bg-gold-soft" /> South Asia &amp; East Africa · Private journeys</h1>
-            <p className="hero-pretitle font-serif italic">Travel well. Travel differently.</p>
+            <h1 className="hero-pretitle font-serif italic">Travel well. Travel differently.</h1>
             <div className="hero-title relative overflow-hidden font-serif leading-none tracking-[-.04em]">
               <AnimatePresence initial={false}>
                 <motion.p key={destination.slug} className="absolute inset-0"
