@@ -23,6 +23,9 @@ npm run seed                 # optional: load src/data into MongoDB (-- --force 
 
 ## Notes
 
+- The `/accommodation` demo uses 159 stays from [Audley Travel’s India directory](https://www.audleytravel.com/india/accommodation). Replace the sample records in `src/data/india-hotels.json` and clear rights or replace the photos in `public/images/demo-stays/` before publishing. Each photo filename matches the hotel slug. Coordinates are approximate destination centres, including the starting cities for trains. Verify individual property coordinates before using them for directions.
+- The map at `/accommodation#map` uses MapLibre GL, OpenFreeMap vector tiles and Natural Earth relief. Listings at the same position share a pin. Country and city selectors use the inventory, defaulting to India and the listing destination when explicit fields are absent. Favourites stay in the visitor’s browser. The enquiry form accepts a hotel slug through the `hotel` query parameter.
+
 - Without `EMAIL_USER`/`EMAIL_PASSWORD`, the contact API logs enquiries to the console in development and returns an error in production.
 - Content API routes read from MongoDB when configured and fall back to `src/data` otherwise.
 - Set `NEXT_PUBLIC_FILM_URL` (embed URL or `.mp4`) to replace the "film coming soon" modal.

@@ -46,6 +46,7 @@ export const mainNav = [
       { label: "Romantic Journeys", href: "/experiences/romantic" },
     ],
   },
+  { label: "Accommodation", href: "/accommodation" },
   {
     label: "Services",
     href: "/services",

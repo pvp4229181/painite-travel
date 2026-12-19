@@ -20,6 +20,7 @@ export default async function sitemap() {
   return [
     page("/", 1, "weekly"),
     page("/destinations", 0.9),
+    page("/accommodation", 0.8),
     page("/journeys", 0.9),
     page("/journeys/multi-country", 0.8),
     page("/experiences", 0.8),

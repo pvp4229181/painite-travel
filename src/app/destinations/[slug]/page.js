@@ -126,6 +126,11 @@ export default async function DestinationPage({ params }) {
                   {x.name}
                 </Link>
               ))}
+              {slug === "india" && (
+                <Link href="/accommodation" className="text-[12px] tracking-[0.12em] text-ivory hover:text-gold">
+                  Accommodation in India
+                </Link>
+              )}
             </nav>
           </div>
         }

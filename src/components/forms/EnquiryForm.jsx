@@ -33,6 +33,7 @@ function Field({ label, id, error, className, children }) {
 export default function EnquiryForm({
   defaultDestination = "",
   defaultJourney = "",
+  defaultMessage = "",
   defaultExperience = "",
   destinations = starterDestinations,
   experiences = starterExperiences,
@@ -178,7 +179,7 @@ export default function EnquiryForm({
           </fieldset>
 
           <Field label="Tell us about your journey" id="message">
-            <textarea id="message" name="message" rows={4} placeholder="A special occasion, a favourite place, or something you have always wanted to do..." className={cn(fieldCls, "resize-y")} />
+            <textarea id="message" name="message" defaultValue={defaultMessage} rows={4} placeholder="A special occasion, a favourite place, or something you have always wanted to do..." className={cn(fieldCls, "resize-y")} />
           </Field>
 
           </div></fieldset>

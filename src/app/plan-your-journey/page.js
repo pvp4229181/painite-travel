@@ -1,4 +1,5 @@
 import JourneyPlanner from "@/components/sections/JourneyPlanner";
+import hotels from "@/data/india-hotels.json";
 import { getDestination, getDestinations, getExperiences, getJourney } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo";
 
@@ -18,5 +19,6 @@ export default async function PlanPage({ searchParams }) {
   ]);
   const destination = destinationDoc?.slug ?? (sp?.destination === "multiple" ? "multiple" : "");
 
-  return <JourneyPlanner destinations={destinations} experiences={experiences} defaultDestination={destination || journey?.destinations[0] || ""} journey={journey} defaultExperience={experiences.find(e => e.slug === sp?.experience)?.slug || ""} />;
+  const hotel = hotels.find((stay) => stay.slug === sp?.hotel);
+  return <JourneyPlanner hotel={hotel} destinations={destinations} experiences={experiences} defaultDestination={destination || journey?.destinations[0] || ""} journey={journey} defaultExperience={experiences.find(e => e.slug === sp?.experience)?.slug || ""} />;
 }

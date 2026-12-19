@@ -4,7 +4,7 @@ import { ArrowUpRight, Clock3, Mail, Phone, MessageCircle, Check } from "lucide-
 import EnquiryForm from "@/components/forms/EnquiryForm";
 import { site } from "@/data/site";
 
-export default function JourneyPlanner({ destinations, experiences, defaultDestination, defaultExperience, journey }) {
+export default function JourneyPlanner({ destinations, experiences, defaultDestination, defaultExperience, journey, hotel }) {
   return <div className="journey-planner">
     <section className="planner-hero">
       <Image quality={90} src="/images/cleaned/regions/galle.webp" alt="The lighthouse on Sri Lanka’s Galle coast" fill priority sizes="100vw" className="object-cover" />
@@ -21,7 +21,13 @@ export default function JourneyPlanner({ destinations, experiences, defaultDesti
       </aside>
       <section id="enquire" className="planner-form-panel" aria-labelledby="planner-form-title">
         <div className="planner-form-heading"><div className="planner-form-eyebrow"><p className="eyebrow text-terracotta">YOUR PRIVATE ENQUIRY</p><span><Clock3 size={14} />24-hour personal reply</span></div><h2 id="planner-form-title">Where would you love to go?</h2><p>A few details are enough to begin. Your name and email are the only essentials.</p></div>
-        <div className="planner-form-body">{journey && <p className="enquiry-selected">Your inspiration: <strong>{journey.title}</strong></p>}<EnquiryForm destinations={destinations} experiences={experiences} defaultDestination={defaultDestination} defaultExperience={defaultExperience} defaultJourney={journey?.slug ?? ""} /></div>
+        <div className="planner-form-body">
+          {journey && <p className="enquiry-selected">Your inspiration: <strong>{journey.title}</strong></p>}
+          {hotel && <p className="enquiry-selected">Your stay in {hotel.place} <strong>{hotel.name}</strong></p>}
+          <EnquiryForm destinations={destinations} experiences={experiences} defaultDestination={defaultDestination}
+            defaultExperience={defaultExperience} defaultJourney={journey?.slug ?? ""}
+            defaultMessage={hotel ? `I would like to include ${hotel.name} in my trip to India.` : ""} />
+        </div>
         <div className="planner-form-footnote"><Check size={16} />Personally reviewed by your travel curator.</div>
       </section>
     </div>
